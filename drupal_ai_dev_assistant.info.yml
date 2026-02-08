@@ -1,0 +1,7 @@
+name: 'Drupal AI Dev Assistant'
+type: module
+description: 'AI tools for contributors: Drush commands for code generation and analysis.'
+core_version_requirement: ^10 || ^11
+package: Development
+dependencies:
+  - drupal:system

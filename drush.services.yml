@@ -1,0 +1,9 @@
+services:
+  drupal_ai_dev_assistant.commands:
+    class: \Drupal\drupal_ai_dev_assistant\Commands\AiDevAssistantCommands
+    arguments: ['@drupal_ai_dev_assistant.ai_provider']
+    tags:
+      - { name: drush.command }
+
+  drupal_ai_dev_assistant.ai_provider:
+    class: \Drupal\drupal_ai_dev_assistant\Ai\MockAiProvider

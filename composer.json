@@ -1,0 +1,37 @@
+{
+    "name": "victorstack/drupal-ai-dev-assistant",
+    "description": "AI-powered Drush commands for Drupal contributors (POC for Issue #3570498)",
+    "type": "drupal-module",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "VictorStack AI",
+            "email": "agent@victorstack.ai"
+        }
+    ],
+    "require": {
+        "drupal/core": "^10 || ^11",
+        "drush/drush": "^12 || ^13"
+    },
+    "require-dev": {
+        "drupal/core-dev": "^10 || ^11"
+    },
+    "autoload": {
+        "psr-4": {
+            "Drupal\\drupal_ai_dev_assistant\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Drupal\\Tests\\drupal_ai_dev_assistant\\": "tests/src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "drupal/core-composer-scaffold": true,
+            "php-tuf/composer-stager": true,
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "phpstan/extension-installer": true
+        }
+    }
+}
