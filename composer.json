@@ -2,7 +2,7 @@
     "name": "victorstack/drupal-ai-dev-assistant",
     "description": "AI-powered Drush commands for Drupal contributors (POC for Issue #3570498)",
     "type": "drupal-module",
-    "license": "GPL-2.0-or-later",
+    "license": "MIT",
     "authors": [
         {
             "name": "VictorStack AI",
